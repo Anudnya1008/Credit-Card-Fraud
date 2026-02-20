@@ -1,0 +1,201 @@
+transaction_time,amount,location,device_type,merchant_category,location_risk_score,time_since_last_transaction,isFraud
+2025-07-19 19:59:00,684.47,Chicago,POS,Clothing,0.7,2.35,0
+2025-07-05 07:51:00,631.97,Los Angeles,Tablet,Travel,0.6,15.05,0
+2025-07-07 22:43:00,1376.77,Chicago,Mobile,Food,0.7,6.58,0
+2025-07-04 21:14:00,195.53,New York,Tablet,Electronics,0.8,4.56,0
+2025-07-26 07:42:00,129.36,Houston,Tablet,Food,0.5,0.85,0
+2025-07-19 16:42:00,713.66,Miami,POS,Food,,0.85,0
+2025-07-14 02:10:00,1204.82,Los Angeles,Mobile,Health,0.6,0.3,0
+2025-07-24 02:13:00,433.35,Miami,POS,Electronics,,10.06,0
+2025-07-05 22:12:00,706.73,Houston,Tablet,Food,0.5,4.6,0
+2025-07-13 16:16:00,1152.46,Seattle,POS,Health,,6.16,0
+2025-07-29 07:05:00,1231.01,Miami,Mobile,Health,,0.1,0
+2025-07-30 22:31:00,1660.63,Los Angeles,Mobile,Electronics,0.6,17.52,0
+2025-07-13 10:29:00,1408.37,Los Angeles,Tablet,Travel,0.6,8.93,0
+2025-07-01 06:40:00,371.0,San Francisco,POS,Food,,1.19,0
+2025-07-07 10:57:00,1484.53,New York,Mobile,Health,0.8,1.0,0
+2025-07-10 18:58:00,758.63,Chicago,Tablet,Electronics,0.7,1.01,0
+2025-07-17 20:11:00,630.16,Los Angeles,Mobile,Food,0.6,1.81,0
+2025-07-08 01:56:00,323.25,Houston,Mobile,Food,0.5,3.72,0
+2025-07-13 09:12:00,891.79,Chicago,POS,Health,0.7,2.83,0
+2025-07-21 02:49:00,834.23,San Francisco,Mobile,Travel,,1.72,0
+2025-07-20 13:34:00,230.67,Miami,POS,Health,,4.73,0
+2025-07-31 08:41:00,623.75,San Francisco,POS,Health,,0.75,0
+2025-07-03 11:50:00,25.3,Los Angeles,Desktop,Electronics,0.6,1.73,0
+2025-07-12 15:05:00,586.0,New York,Mobile,Clothing,0.8,2.28,0
+2025-07-20 14:23:00,359.63,Chicago,Desktop,Health,0.7,3.04,0
+2025-07-26 10:16:00,1668.37,Seattle,Tablet,Food,,7.69,0
+2025-07-19 01:42:00,1724.91,New York,POS,Food,0.8,1.11,1
+2025-07-21 22:10:00,1843.11,Seattle,Tablet,Health,,3.61,0
+2025-07-20 12:53:00,1151.07,Miami,POS,Travel,,4.49,0
+2025-07-06 05:48:00,816.01,Los Angeles,Desktop,Health,0.6,0.24,0
+2025-07-21 22:32:00,1665.73,Los Angeles,Mobile,Clothing,0.6,4.68,0
+2025-07-05 19:37:00,494.2,Houston,POS,Health,0.5,0.93,0
+2025-07-04 13:54:00,797.58,Los Angeles,Tablet,Electronics,0.6,0.34,0
+2025-07-16 03:47:00,1560.44,New York,Mobile,Health,0.8,14.87,0
+2025-07-24 05:00:00,395.87,Seattle,Tablet,Travel,,16.85,0
+2025-07-30 08:59:00,1631.92,San Francisco,Mobile,Electronics,,8.26,0
+2025-07-12 15:35:00,402.57,Houston,Desktop,Food,0.5,1.82,0
+2025-07-09 01:29:00,1903.07,Miami,POS,Clothing,,0.51,0
+2025-07-26 15:44:00,1522.16,Chicago,Tablet,Travel,0.7,5.76,0
+2025-07-07 20:53:00,885.13,Chicago,POS,Travel,0.7,2.9,0
+2025-07-13 12:01:00,1186.93,Los Angeles,Mobile,Travel,0.6,0.65,0
+2025-07-22 00:20:00,909.31,New York,Tablet,Travel,0.8,3.42,1
+2025-07-04 11:48:00,1292.89,Seattle,Mobile,Health,,0.17,0
+2025-07-28 00:53:00,1019.06,Chicago,Mobile,Clothing,0.7,12.0,0
+2025-07-27 00:24:00,1307.16,Los Angeles,POS,Health,0.6,1.5,0
+2025-07-07 20:46:00,1915.87,Chicago,Mobile,Travel,0.7,5.43,0
+2025-07-04 20:06:00,1014.05,San Francisco,Mobile,Electronics,,1.87,0
+2025-07-20 22:08:00,1982.06,Houston,Desktop,Travel,0.5,3.67,1
+2025-07-17 23:15:00,1836.69,Chicago,POS,Travel,0.7,3.96,1
+2025-07-31 21:32:00,1199.79,Seattle,Tablet,Food,,1.02,0
+2025-07-16 00:06:00,198.07,Miami,POS,Travel,,17.46,0
+2025-07-12 11:14:00,1450.23,Miami,Desktop,Travel,,7.46,0
+2025-07-04 17:01:00,1169.65,San Francisco,Tablet,Travel,,14.03,0
+2025-07-30 20:35:00,1399.98,Chicago,Desktop,Health,0.7,11.26,0
+2025-07-04 20:32:00,626.07,Chicago,Tablet,Electronics,0.7,4.56,0
+2025-07-31 11:56:00,1408.63,Miami,Mobile,Clothing,,12.75,0
+2025-07-24 03:24:00,730.04,Los Angeles,Tablet,Electronics,0.6,0.46,0
+2025-07-10 17:57:00,690.05,Seattle,POS,Electronics,,1.09,0
+2025-07-11 07:26:00,1999.95,San Francisco,Mobile,Travel,,0.23,0
+2025-07-05 14:28:00,1020.3,Houston,Mobile,Travel,0.5,1.97,0
+2025-07-29 03:03:00,270.79,Chicago,Desktop,Electronics,0.7,2.46,0
+2025-07-09 05:31:00,1664.38,Seattle,Desktop,Clothing,,1.58,1
+2025-07-02 23:43:00,827.61,Miami,Desktop,Clothing,,8.82,0
+2025-07-28 18:55:00,577.01,Miami,POS,Electronics,,2.21,0
+2025-07-25 07:16:00,485.95,Seattle,POS,Electronics,,1.65,0
+2025-07-17 17:46:00,1359.83,Houston,POS,Clothing,0.5,3.91,0
+2025-07-13 19:46:00,1558.47,Houston,POS,Electronics,0.5,0.76,0
+2025-07-10 02:07:00,1604.51,San Francisco,Tablet,Food,,8.1,0
+2025-07-30 04:20:00,966.38,Los Angeles,Mobile,Health,0.6,0.39,0
+2025-07-06 16:10:00,577.28,Seattle,Desktop,Travel,,21.67,0
+2025-07-21 10:46:00,1811.56,San Francisco,POS,Food,,7.4,0
+2025-07-11 02:31:00,1635.24,Los Angeles,Mobile,Clothing,0.6,1.11,0
+2025-07-03 10:10:00,798.94,Los Angeles,Desktop,Clothing,0.6,0.03,0
+2025-07-04 17:08:00,756.08,New York,Tablet,Food,0.8,8.45,0
+2025-07-30 13:55:00,677.23,San Francisco,Desktop,Food,,6.14,0
+2025-07-14 01:20:00,1835.62,Chicago,Desktop,Clothing,0.7,6.53,0
+2025-07-21 09:59:00,1234.54,New York,Mobile,Travel,0.8,7.38,0
+2025-07-10 19:33:00,1671.58,Houston,POS,Food,0.5,0.38,0
+2025-07-14 02:41:00,482.9,New York,Mobile,Electronics,0.8,2.22,0
+2025-07-20 02:33:00,1281.51,Houston,POS,Food,0.5,0.62,0
+2025-07-06 01:05:00,1675.01,Chicago,Mobile,Health,0.7,9.94,0
+2025-07-27 04:06:00,491.46,San Francisco,Tablet,Clothing,,4.88,0
+2025-07-01 01:42:00,1233.47,San Francisco,POS,Electronics,,2.01,0
+2025-07-31 05:40:00,1339.75,Houston,Tablet,Food,0.5,0.33,0
+2025-07-24 22:35:00,1092.72,Seattle,Mobile,Clothing,,1.86,0
+2025-07-22 09:30:00,96.63,Chicago,Tablet,Travel,0.7,1.97,0
+2025-07-01 17:44:00,720.62,New York,Tablet,Electronics,0.8,6.54,0
+2025-07-30 21:43:00,1260.23,Seattle,Tablet,Electronics,,5.07,0
+2025-07-03 00:25:00,711.08,Los Angeles,Desktop,Clothing,0.6,10.91,0
+2025-07-22 18:41:00,1267.15,Seattle,Desktop,Food,,3.2,0
+2025-07-21 19:54:00,83.6,San Francisco,Mobile,Electronics,,0.64,0
+2025-07-02 21:46:00,638.04,Los Angeles,POS,Health,0.6,6.25,0
+2025-07-22 13:04:00,514.09,Seattle,Desktop,Travel,,7.15,0
+2025-07-17 05:54:00,1725.66,New York,Tablet,Travel,0.8,4.12,0
+2025-07-06 15:57:00,1600.69,Chicago,POS,Clothing,0.7,7.37,0
+2025-07-18 14:19:00,684.68,San Francisco,POS,Clothing,,3.4,0
+2025-07-17 17:14:00,1849.38,Houston,Tablet,Food,0.5,3.7,0
+2025-07-20 07:40:00,167.06,Houston,Desktop,Health,0.5,2.79,0
+2025-07-14 08:52:00,649.21,New York,Tablet,Travel,0.8,0.13,0
+2025-07-14 22:46:00,897.37,Miami,POS,Electronics,,0.57,0
+2025-07-21 04:51:00,709.58,New York,Tablet,Health,0.8,0.16,0
+2025-07-20 19:04:00,556.37,Seattle,Mobile,Food,,5.06,0
+2025-07-31 13:06:00,1278.65,Los Angeles,Desktop,Food,0.6,1.89,0
+2025-07-07 11:57:00,1698.85,Miami,POS,Food,,3.55,0
+2025-07-06 17:52:00,143.79,Seattle,Tablet,Travel,,11.91,0
+2025-07-18 10:10:00,1899.44,New York,Desktop,Clothing,0.8,1.43,1
+2025-07-17 21:11:00,750.31,Seattle,Mobile,Health,,2.64,0
+2025-07-07 06:23:00,1063.63,Chicago,Tablet,Travel,0.7,7.04,0
+2025-07-12 08:38:00,1921.43,New York,Desktop,Clothing,0.8,1.3,0
+2025-07-24 13:30:00,780.1,Houston,Mobile,Travel,0.5,0.4,0
+2025-07-12 20:18:00,1411.04,San Francisco,Tablet,Clothing,,1.71,0
+2025-07-10 02:38:00,254.05,Seattle,Mobile,Clothing,,0.88,0
+2025-07-08 20:35:00,1798.37,Chicago,Mobile,Travel,0.7,13.27,0
+2025-07-31 09:27:00,701.38,New York,Tablet,Travel,0.8,8.25,1
+2025-07-08 04:02:00,1426.5,Miami,Desktop,Travel,,5.02,0
+2025-07-24 03:41:00,456.24,San Francisco,Desktop,Electronics,,10.26,0
+2025-07-23 11:36:00,62.31,Houston,Tablet,Clothing,0.5,8.14,0
+2025-07-26 02:32:00,268.24,New York,Mobile,Travel,0.8,1.03,0
+2025-07-19 02:53:00,1999.19,Miami,POS,Health,,11.15,0
+2025-07-19 16:41:00,1540.64,Seattle,Mobile,Electronics,,3.88,0
+2025-07-15 10:16:00,1288.25,Chicago,POS,Health,0.7,8.24,0
+2025-07-16 16:18:00,265.39,Seattle,Desktop,Electronics,,11.32,0
+2025-07-20 16:32:00,1010.7,Seattle,Mobile,Food,,1.91,0
+2025-07-24 13:54:00,314.5,San Francisco,Desktop,Travel,,0.58,0
+2025-07-11 06:16:00,698.59,Houston,Tablet,Food,0.5,1.29,1
+2025-07-12 09:43:00,400.64,Houston,Tablet,Electronics,0.5,2.79,0
+2025-07-29 10:41:00,612.62,Houston,Mobile,Health,0.5,8.52,0
+2025-07-30 04:07:00,345.59,Houston,Desktop,Electronics,0.5,9.86,0
+2025-07-30 23:30:00,1252.71,Houston,Tablet,Health,0.5,0.03,0
+2025-07-02 20:59:00,1652.22,New York,Mobile,Food,0.8,3.57,0
+2025-07-30 04:38:00,1544.33,Los Angeles,Desktop,Health,0.6,2.7,0
+2025-07-19 23:01:00,1240.04,New York,POS,Health,0.8,1.26,0
+2025-07-14 04:23:00,1287.4,Los Angeles,POS,Electronics,0.6,0.64,0
+2025-07-19 11:33:00,601.89,New York,Mobile,Electronics,0.8,2.06,0
+2025-07-21 00:09:00,837.09,Chicago,Desktop,Travel,0.7,14.32,0
+2025-07-28 14:38:00,295.9,Seattle,Tablet,Travel,,1.95,0
+2025-07-19 03:30:00,270.22,Los Angeles,Mobile,Travel,0.6,3.66,0
+2025-07-12 00:02:00,938.28,Los Angeles,POS,Electronics,0.6,6.07,0
+2025-07-07 09:52:00,202.66,Los Angeles,POS,Health,0.6,2.26,0
+2025-07-20 00:42:00,504.06,Seattle,Desktop,Travel,,17.84,0
+2025-07-27 06:59:00,1445.05,San Francisco,Desktop,Clothing,,16.41,0
+2025-07-24 10:13:00,938.96,Los Angeles,POS,Food,0.6,1.45,0
+2025-07-05 02:21:00,1891.01,Houston,POS,Electronics,0.5,3.44,0
+2025-07-10 18:59:00,1170.85,New York,Mobile,Travel,0.8,1.79,0
+2025-07-23 12:33:00,1199.06,Seattle,POS,Travel,,1.68,0
+2025-07-25 10:12:00,26.27,New York,POS,Electronics,0.8,0.19,0
+2025-07-13 00:52:00,1457.74,Seattle,POS,Travel,,4.7,0
+2025-07-03 01:25:00,807.16,Houston,Desktop,Travel,0.5,3.49,0
+2025-07-26 04:16:00,584.32,Chicago,POS,Health,0.7,0.26,0
+2025-07-13 17:31:00,1652.37,Houston,Mobile,Electronics,0.5,1.63,0
+2025-07-05 09:36:00,793.87,Seattle,Tablet,Health,,11.94,0
+2025-07-17 15:20:00,1512.38,San Francisco,POS,Health,,1.37,0
+2025-07-02 19:58:00,100.15,San Francisco,Tablet,Clothing,,0.78,0
+2025-07-24 15:14:00,919.41,Houston,Desktop,Travel,0.5,3.36,0
+2025-07-28 21:38:00,643.87,Chicago,Tablet,Health,0.7,21.22,0
+2025-07-16 07:24:00,1019.56,Houston,POS,Health,0.5,1.39,0
+2025-07-14 15:27:00,955.04,New York,Tablet,Travel,0.8,5.58,0
+2025-07-31 15:58:00,228.11,Chicago,Tablet,Food,0.7,7.17,0
+2025-07-28 03:59:00,954.43,Miami,Desktop,Food,,1.36,0
+2025-07-27 13:21:00,966.09,Houston,POS,Electronics,0.5,6.51,0
+2025-07-31 23:32:00,491.97,Houston,Mobile,Electronics,0.5,2.29,0
+2025-07-01 20:41:00,887.67,Chicago,Desktop,Clothing,0.7,5.0,0
+2025-07-10 06:42:00,826.65,Seattle,POS,Food,,5.02,0
+2025-07-07 06:49:00,1042.18,Houston,Tablet,Clothing,0.5,3.84,0
+2025-07-24 21:57:00,759.88,San Francisco,POS,Health,,0.47,0
+2025-07-16 13:54:00,1097.08,Miami,Tablet,Health,,9.02,0
+2025-07-23 00:51:00,392.61,San Francisco,Tablet,Health,,1.93,1
+2025-07-14 14:02:00,457.49,Los Angeles,Tablet,Electronics,0.6,1.03,0
+2025-07-23 06:07:00,640.91,Los Angeles,Tablet,Travel,0.6,0.21,0
+2025-07-06 13:07:00,1151.22,Houston,POS,Clothing,0.5,4.47,0
+2025-07-16 16:58:00,1909.67,Seattle,Desktop,Travel,,5.66,0
+2025-07-02 21:56:00,582.38,Miami,Mobile,Travel,,0.08,0
+2025-07-21 03:11:00,1315.38,Miami,POS,Electronics,,3.59,0
+2025-07-10 04:42:00,1657.62,Los Angeles,Tablet,Electronics,0.6,1.28,0
+2025-07-05 23:18:00,1235.2,Houston,Desktop,Electronics,0.5,5.18,0
+2025-07-03 07:26:00,1342.97,Houston,Desktop,Electronics,0.5,0.96,0
+2025-07-03 09:20:00,209.39,Los Angeles,POS,Food,0.6,5.87,0
+2025-07-07 06:09:00,20.31,Houston,Desktop,Clothing,0.5,2.44,0
+2025-07-30 17:07:00,1870.71,Chicago,POS,Electronics,0.7,13.8,0
+2025-07-14 01:44:00,649.12,Miami,Mobile,Food,,0.74,0
+2025-07-30 16:29:00,1152.53,Houston,Mobile,Electronics,0.5,2.09,0
+2025-07-20 00:26:00,1765.67,San Francisco,Mobile,Clothing,,0.6,0
+2025-07-23 13:05:00,380.76,Miami,Tablet,Food,,12.93,0
+2025-07-01 10:07:00,603.8,Houston,Mobile,Travel,0.5,10.49,0
+2025-07-13 22:49:00,914.15,Miami,POS,Electronics,,1.49,0
+2025-07-23 22:44:00,941.36,San Francisco,Mobile,Travel,,5.39,0
+2025-07-08 09:29:00,1464.93,Miami,Tablet,Electronics,,8.5,0
+2025-07-01 15:23:00,1475.87,Seattle,Tablet,Health,,4.05,0
+2025-07-31 16:37:00,1516.99,San Francisco,POS,Clothing,,3.77,0
+2025-07-24 10:49:00,662.57,Chicago,Mobile,Electronics,0.7,1.38,0
+2025-07-07 09:35:00,960.13,San Francisco,Mobile,Travel,,0.49,1
+2025-07-18 10:57:00,478.69,Seattle,Tablet,Travel,,11.38,0
+2025-07-14 17:48:00,1169.1,Houston,Mobile,Travel,0.5,11.53,0
+2025-07-30 17:59:00,725.51,San Francisco,Mobile,Food,,5.01,0
+2025-07-22 04:20:00,620.54,Chicago,Tablet,Food,0.7,2.07,0
+2025-07-30 01:38:00,1833.1,Los Angeles,Tablet,Health,0.6,2.15,0
+2025-07-11 01:13:00,446.07,San Francisco,POS,Electronics,,6.47,0
+2025-07-21 16:57:00,1497.99,Houston,Tablet,Clothing,0.5,11.37,0
+2025-07-25 23:54:00,1826.47,Seattle,Desktop,Electronics,,10.91,0
+2025-07-31 23:06:00,1511.93,Seattle,Mobile,Health,,7.57,0

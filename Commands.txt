@@ -1,0 +1,7 @@
+Commands to run:
+
+To create env: python -m venv myenv
+To activate env:  myenv\Scripts\activate
+To install fastapi:  pip install fastapi uvicorn pydantic
+To run application - uvicorn main:app --reload
+To run versions requirement doc - pip install -r requirements.txt
